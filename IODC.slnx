@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="IODC.AppHost/IODC.AppHost.csproj" />
+  <Project Path="IODC.ServiceDefaults/IODC.ServiceDefaults.csproj" />
+  <Project Path="IODC/IODC.csproj" />
+</Solution>
